@@ -117,6 +117,96 @@ python3 fullbay_agent.py tools     # list Cotlet.dev tools
 python3 fullbay_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Fullbay
+
+These are real jobs Fullbay users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Fullbay account.
+
+### Technician hours
+
+#### Can ChatGPT or Claude find the overtime my technicians worked in Fullbay so I can bill it as a separate line?
+
+Yes. With Cotlet, your agent reads this week's service orders and technician time in your signed-in Fullbay account, lists who worked after hours or over 8 hours in a day and proposes an overtime labor line for each. Nothing changes until you say yes.
+
+Ask your agent: "Look at this week's Fullbay service orders. Which technicians worked after hours or over 8 hours in a day? Propose an overtime line for each. Show the list first."
+
+As an API endpoint: Yes. Save the overtime check as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier.
+
+#### Can AI show each technician's billed hours against worked hours in Fullbay and flag anyone under 70%?
+
+Yes. Fullbay has technician dashboards and utilization reports of its own. With Cotlet, your agent reads them in your signed-in account for last month, works out billed against worked hours per technician and flags the ones under your line, as a table or a file.
+
+Ask your agent: "Show each Fullbay technician's hours billed against hours worked for last month and flag anyone under 70 percent."
+
+As an API endpoint: Yes. Save the utilization table as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+### Estimates and fleets
+
+#### Which Fullbay estimates have fleets not approved yet, and can AI draft a short email to each contact?
+
+Yes. Fullbay's Customer Portal lets a fleet approve or deny each line of an estimate. With Cotlet, your agent lists the estimates still waiting in your signed-in account and drafts a short email to each contact. Nothing is sent until you say yes.
+
+Ask your agent: "List the Fullbay estimates sent to fleets that are not approved yet, with age and total, and draft a short email to each contact."
+
+As an API endpoint: Yes. Save the unapproved estimate list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier.
+
+#### Which fleets have not paid their Fullbay invoices for over 30 days, and can AI draft a payment reminder for each?
+
+Yes. With Cotlet, your agent reads the open invoices in your signed-in Fullbay account, groups the ones unpaid over 30 days by fleet customer and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Fullbay invoices unpaid for over 30 days by customer with amount and days late, and draft a payment reminder for each fleet."
+
+As an API endpoint: Yes. Save the unpaid invoice list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+#### Can AI list the customer units in Fullbay that are due for preventive maintenance in the next two weeks?
+
+Partly. Fullbay's Automated Service Orders tell you what work a unit needs and when. With Cotlet, your agent reads the units in your signed-in account and lists the ones due in the next two weeks with customer and the work due, ready for you to call.
+
+Ask your agent: "Which customer units in Fullbay are due for preventive maintenance in the next 2 weeks? List unit, customer and what is due."
+
+As an API endpoint: Yes. Save the due-units list as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Parts and cores
+
+#### Which Fullbay service orders are waiting on parts that were ordered but not received?
+
+Yes. With Cotlet, your agent reads the open service orders and purchase orders in your signed-in Fullbay account and lists each order waiting on parts, with the vendor and how long it has waited, so your parts manager can chase it.
+
+Ask your agent: "Which open Fullbay service orders are waiting on parts that were ordered but not received? List order, vendor and days waiting."
+
+As an API endpoint: Yes. Save the waiting-parts list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier.
+
+#### Which cores have I not returned to the vendor in Fullbay, and how much credit is waiting on each?
+
+Yes. Fullbay has core management of its own. With Cotlet, your agent reads it in your signed-in account and lists the cores not yet returned, by vendor, with the credit waiting on each, so nothing is left unclaimed.
+
+Ask your agent: "Which cores have I not returned to the vendor in Fullbay yet? List vendor, part and the credit waiting on each."
+
+As an API endpoint: Yes. Save the open cores list as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier.
+
+### Books, tax and exports
+
+#### Can AI put this month's Fullbay invoices and payments in one sheet so my bookkeeper can match them to QuickBooks?
+
+Partly. Fullbay's own QuickBooks integration exports invoices and payments to QuickBooks. With Cotlet, your agent also reads the month's invoices and payments in your signed-in account and puts them in one sheet by customer and invoice number, for the checks your bookkeeper still does.
+
+Ask your agent: "Take this month's Fullbay invoices and payments and put them in one sheet by customer and invoice number for my bookkeeper."
+
+As an API endpoint: Yes. Save the monthly read as an endpoint in Cotlet and call it on the first of each month from n8n or Make to fill a Google Sheet.
+
+#### Can AI list every Fullbay invoice from last quarter with the tax charged and the customer's tax status, so I can check it before an audit?
+
+Partly. Fullbay lists 29 reports in five categories, and which tax detail each one shows is not stated. With Cotlet, your agent reads the invoices and customer tax settings in your signed-in account and builds one list for you to compare with what you filed.
+
+Ask your agent: "For last quarter, list every Fullbay invoice with the customer, the tax charged and the customer's tax status."
+
+As an API endpoint: Yes. Save the tax list as an endpoint in Cotlet and call it each quarter from n8n, Make or a script.
+
+#### How do I get my Fullbay parts inventory, customers and units into clean sheets with one row per item?
+
+Yes. Fullbay's public pages do not confirm a data export. With Cotlet, your agent goes through the parts inventory, customers and units in your signed-in account and writes each list to its own sheet, one row per item, with no broken lines.
+
+Ask your agent: "Export my Fullbay parts inventory, customers and units into three separate sheets with one row per item."
+
 ## Questions from Fullbay users
 
 **Does Fullbay have an API?**
